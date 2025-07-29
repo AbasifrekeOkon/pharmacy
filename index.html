@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phamarcy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+</head>
+
+<body>
+  <header>
+    <div class="navbar">
+      PHARMACY
+      <i class="fa-solid fa-prescription-bottle-medical"></i>
+    </div>
+
+    <!-- <div class="nav"> -->
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+      <li><a href="services.html">SERVICES</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="product.html">PRODUCTS</a></li>
+
+
+    </ul>
+
+    <nav class="navba">
+      <ul>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle"><i class="fa-solid fa-list"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+
+
+  </header>
+
+
+
+  <!-- section one -->
+  <section id="sect1">
+    <!-- <h1>Appex Phamarcy</h1> -->
+    <div class="sect1">
+
+      <div class="subsect1">
+
+        <p>We're Here To Save AS Many Life As Possible,
+          With Our Services,And With God.
+
+        </p>
+
+      </div>
+
+      <div class="text" id="typing-text">
+       <p id="typingly">YOU'RE WELCOME TO APPEX PHAMARCY, HERE WE MEET EXPECTATION.</p> 
+      </div>
+      <button><a href="contact.html">Contact Us</a></button>
+  </section>
+
+
+  <!-- section two -->
+  <Section id="sect2">
+  
+    <div class="worker">
+      <div class="sect2">
+        <figure>
+          <img src="images/3-pharmacist-smiling-in-pharmacy-gorodenkoff-productionsscience-photo-library.jpg"
+            alt="our WORKERS">
+          <figcaption>
+            <h1>Mr Anietie Okon</h1>
+            <p id="cab">A Senior Specialist </p>
+          </figcaption>
+        </figure>
+      </div>
+
+
+      <div class="sect2">
+        <figure>
+          <img src="images/4-pharmacist-smiling-in-pharmacy-gorodenkoff-productionsscience-photo-library.jpg"
+            alt="our WORKERS">
+          <figcaption>
+            <h1>Mrs Jane Franklin</h1>
+            <p id="cab">A Senior Specialist</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </Section>
+
+  <script>
+    const text = "  YOU'RE WELCOME TO APPEX PHAMARCY, HERE WE MEET EXPECTATION.";
+    const target = document.getElementById("typingly");
+    let index = 0;
+
+    function typeEffect() {
+      if (index < text.length) {
+        target.innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 50); // typing speed
+      } else {
+        // Wait a bit, then restart
+        setTimeout(() => {
+          target.innerHTML = "";
+          index = 0;
+          typeEffect();
+        }, 1500); // delay before restarting
+      }
+    }
+
+    window.onload = typeEffect;
+  </script>
+
+  <section id="sect3">
+    <h1>OUR SERVICES</h1>
+    <div class="services">
+      <div class="service">
+        <figure><img src="images/1-alli-weight-loss-drug-mark-thomasscience-photo-library.jpg"
+            alt="Prescription Services">
+          <figcaption>
+            <h2>Prescription Services</h2>
+            <p>We provide comprehensive prescription services to meet your healthcare needs.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="service">
+        <figure><img src="images/2-pharmacists-working-in-pharmacy-gorodenkoff-productionsscience-photo-library.jpg"
+            alt="">
+          <figcaption>
+            <h2>Over-the-Counter Medications</h2>
+            <p>We offer a wide range of over-the-counter medications for common ailments.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="service">
+        <figure>
+          <img src="images/3-pharmacist-advising-female-customer-gorodenkoff-productionsscience-photo-library.jpg"
+            alt="health advice image">
+          <figcaption>
+            <h2>Health Advice</h2>
+            <p>Our pharmacists are here to provide you with expert health advice.</p>
+          </figcaption>
+        </figure>
+
+      </div>
+      <div class="service">
+        <figure><img src="images/8-prescription-sherry-yates-youngscience-photo-library.jpg" alt="vaccinations image">
+          <figcaption>
+            <h2>Vaccinations</h2>
+            <p>We offer various vaccinations to help protect you and your family.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="service">
+        <figure><img src="images/24-pharmacist-mark-thomasscience-photo-library.jpg" alt="consultation image">
+          <figcaption>
+            <h2>Consultation</h2>
+            <p>Our pharmacists are available for consultations to answer your questions.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="service">
+        <figure><img src="images/3-chemotherapy-drug-preparation-jim-west.jpg" alt="health screenings image">
+          <figcaption>
+            <h2>Health Screenings</h2>
+            <p>We provide various health screenings to help you stay healthy.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <section id="sect4">
+    <h1>OUR MISSION</h1>
+    <div class="sect4">
+      <p>At Appex Pharmacy, our mission is to provide high-quality pharmaceutical care and services to our community. We
+        are committed to improving the health and well-being of our patients through personalized care, expert advice,
+        and a wide range of medications and health products.</p>
+      <p>We strive to be a trusted partner in your healthcare journey, ensuring that you receive the best possible
+        support and guidance for your health needs.</p>
+
+    </div>
+  </section>
+
+
+
+
+  <section id="sect5">
+    <h1>OUR PRODUCTS</h1>
+    <div class="products">
+      <div class="product">
+        <figure>
+          <img src="images/1-alli-weight-loss-drug-mark-thomasscience-photo-library.jpg" alt="Product 1">
+          <figcaption>
+            <h2>Alli Weight Loss Drug</h2>
+            <p>A weight loss medication that helps you lose weight by blocking some of the fat you eat.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="product">
+        <figure>
+          <img src="images/7-sativex-multiple-sclerosis-drug-mark-thomasscience-photo-library.jpg"
+            alt="Sativex for Multiple Sclerosis">
+          <figcaption>
+            <h2>Sativex for Multiple Sclerosis</h2>
+            <p>A medication used to treat symptoms of multiple sclerosis, such as muscle stiffness and spasms.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="product">
+        <figure>
+          <img src="images/tamoxifen-breast-cancer-drug-mark-thomasscience-photo-library.jpg" alt="Drugs Capsule">
+          <figcaption>
+            <h2>Tamoxifen</h2>
+            <p>Drug for Breast Cancer.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+
+      <div class="product">
+        <figure>
+          <img src="images/acetaminophen-bottle-sherry-yates-youngscience-photo-library.jpg" alt="Product 4">
+          <figcaption>
+            <h2>Acetaminophen</h2>
+            <p>A common pain reliever and fever reducer.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+
+
+      <div class="product">
+        <figure>
+          <img src="images/pharmacist-with-diabetes-drug-mark-thomas.jpg" alt="Product 5">
+          <figcaption>
+            <h2>Trajenta Drugs</h2>
+            <p>A Medication For Treating Diabetes.</p>
+          </figcaption>
+        </figure>
+
+      </div>
+
+
+      <div class="product">
+        <figure>
+          <img src="images/1-tamiflu-influenza-drug-mark-thomasscience-photo-library.jpg" alt="Product 6">
+          <figcaption>
+            <h2>Tamiflu</h2>
+            <p>A medication used to treat influenza (the flu).</p>
+          </figcaption>
+        </figure>
+      </div>
+
+
+
+      <div class="product">
+        <figure>
+          <img src="images/1-vitamin-d-pills-in-sun-light-medicine-and-pharmacy-michal-bednarek.jpg" alt="Product 7">
+          <figcaption>
+            <h2>Vitamin D Pills</h2>
+            <p>Essential for maintaining healthy bones and immune function.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+
+      <div class="product">
+        <figure>
+          <img src="images/1-pills-spilling-from-bottle-digicomphotoscience-photo-library.jpg" alt="Product 8">
+          <figcaption>
+            <h2>Pills Spilling from Bottle</h2>
+            <p>A visual representation of various pills and medications.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+
+      <div class="product">
+        <figure>
+          <img src="images/8-prescription-sherry-yates-youngscience-photo-library.jpg" alt="Prescription">
+          <figcaption>
+            <h2>Prescription</h2>
+            <p>A visual representation of a prescription medication.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="sect6">
+
+    <div class="sect6">
+      <h1>ORDER ONLINE</h1>
+      <p>We offer a convenient online ordering system for our medications and health products. You can easily browse our
+        products, place orders, and have them delivered to your doorstep.</p>
+      <p>Order your medications and health products online for convenience and quick delivery. Our online ordering
+        system
+        is secure and easy to use, allowing you to manage your prescriptions and health needs from the comfort of your
+        home.</p>
+      <button>Order Now</button>
+
+
+    </div>
+
+  </section>
+
+
+
+  <section id="sect7">
+    <h1>OUR CUSTOMERS</h1>
+    <p>We value our customers and their feedback. Here are some testimonials from our satisfied customers</p>
+    <div class="customer">
+
+      <div class="customer-reviews">
+        <figure>
+          <img src="images/male-customer-holding-box-of-medicine-gorodenkoff-productionsscience-photo-library.jpg"
+            alt="male customer">
+          <figcaption>
+
+            <p id="can">"I love the convenience of their online ordering system. It makes getting my medications so
+              easy!"</p>
+            <h2>John Doe</h2>
+
+          </figcaption>
+        </figure>
+
+      </div>
+
+
+      <div class="customer-reviews">
+        <figure>
+          <img src="images/woman-looking-at-medication-in-pharmacy-gorodenkoff-productionsscience-photo-library.jpg"
+            alt="female customer">
+          <figcaption>
+            <p id="can">"I love the convenience of their online ordering system. It makes getting my medications so
+              easy!"</p>
+            <h2>Jane Smith</h2>
+          </figcaption>
+
+        </figure>
+
+      </div>
+
+      <div class="customer-reviews">
+        <figure>
+          <img src="images/1-woman-choosing-medication-in-pharmacy-gorodenkoff-productionsscience-photo-library.jpg"
+            alt="female customer">
+          <figcaption>
+            <p id="can">"I love the convenience of their online ordering system. It makes getting my medications so
+              easy!"</p>
+            <h2>Juan Pedro</h2>
+          </figcaption>
+
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- section eight -->
+  <section id="sect8">
+    <h1>OUR RATINGS</h1>
+    <p>We take pride in our customer satisfaction and strive to provide the best service possible. Here are some of
+      our ratings</p>
+    <div class="sect8">
+      <div class="rating">
+        <h2>4.8/5</h2>
+        <p>Based on 1000+ reviews</p>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <div class="rating">
+        <h2>4.9/5</h2>
+        <p>Based on 500+ reviews</p>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <div class="rating">
+        <h2>4.7/5</h2>
+        <p>Based on 300+ reviews</p>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="sect9">
+    <h1>Health Resources</h1>
+    <div class="sect9">
+      <p>Explore our collection of health resources to help you stay informed and make better health decisions.</p>
+      <ul>
+        <li><a href="https://www.example.com/medication-guides" target="_blank">Medication Guides</a></li>
+        <li><a href="https://www.example.com/health-tips" target="_blank">Health Tips</a></li>
+        <li><a href="https://www.example.com/wellness-articles" target="_blank">Wellness Articles</a></li>
+      </ul>
+    </div>
+
+  </section>
+
+
+  <footer>
+
+    <div class="footer-logo">
+      <i class="fa-solid fa-prescription-bottle-medical"></i>
+      <h1>APPEX<sub>PHARMACY</sub></h1>
+      <br>
+      <p>Your Health, Our Priority</p>
+    </div>
+
+    <div class="footer-contact">
+      <h2>Contact Us</h2>
+      <br>
+      <p>Email: <a href="mailto:info@appexpharmacy.com">info@appexpharmacy.com</a></p>
+    </div>
+
+    <div class="footer-contact">
+      <h2>Phone</h2>
+      <br>
+      <p>Phone: <a href="tel:+1234567890">+1 234 567 890</a></p>
+
+    </div>
+
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+
+
+    <div class="social-media">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+    </div>
+    <p>Designed By Okon Abasifreke</p>
+    <p>&copy; 2025 Medicine Store. All rights reserved.</p>
+
+    <a href="#">Back to top</a>
+
+
+
+  </footer>
+
+
+
+
+
+</body>
+
+</html>

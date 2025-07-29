@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>product page</title>
+  <link rel="stylesheet" href="product.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+
+
+</head>
+
+<body>
+  <header>
+    <div class="navbar">
+      PHARMACY
+      <i class="fa-solid fa-prescription-bottle-medical"></i>
+    </div>
+
+    <!-- <div class="nav"> -->
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+      <li><a href="services.html">SERVICES</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="product.html">PRODUCTS</a></li>
+
+
+    </ul>
+
+    <nav class="navba">
+      <ul>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle"><i class="fa-solid fa-list"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+
+
+  </header>
+
+
+
+
+  <section id="sect1">
+    <div id="type-text" class="text">
+      <p id="typing">Discover our wide range of products, form vitamins to wellness essentials,all at affordable price!
+      </p>
+
+    </div>
+
+    <div class="loader"></div>
+
+  </section>
+
+
+
+  <script>
+    const text = "Discover our wide range of products, from vitamins to wellness essentials, all at affordable prices!";
+    const target = document.getElementById("typing");
+    let index = 0;
+
+    function typeEffect() {
+      if (index < text.length) {
+        target.innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 50); // typing speed
+      } else {
+        // Wait a bit, then restart
+        setTimeout(() => {
+          target.innerHTML = "";
+          index = 0;
+          typeEffect();
+        }, 1500); // delay before restarting
+      }
+    }
+
+    window.onload = typeEffect;
+  </script>
+
+  <!-- section two -->
+  <section id="sect2">
+    <h1>OUR PRODUCTS</h1>
+    <div class="products">
+      <div class="product">
+        <div class="front">
+          <figure>
+            <img src="images/1-alli-weight-loss-drug-mark-thomasscience-photo-library.jpg" alt="Product 1">
+          </figure>
+          <div class="back">
+            <figcaption>
+              <h2>Alli Weight Loss Drug</h2>
+              <p>A weight loss medication that helps you lose weight by blocking some of the fat you eat.</p>
+            </figcaption>
+          </div>
+        </div>
+
+        <div class="product">
+          <div class="front">
+            <figure>
+              <img src="images/7-sativex-multiple-sclerosis-drug-mark-thomasscience-photo-library.jpg"
+                alt="Sativex for Multiple Sclerosis">
+            </figure>
+          </div>
+          <div class="back">
+            <figcaption>
+              <h2>Sativex for Multiple Sclerosis</h2>
+              <p>A medication used to treat symptoms of multiple sclerosis, such as muscle stiffness and spasms.</p>
+            </figcaption>
+          </div>
+        </div>
+
+
+        <div class="product">
+          <div class="front">
+            <figure>
+              <img src="images/tamoxifen-breast-cancer-drug-mark-thomasscience-photo-library.jpg" alt="Drugs Capsule">
+            </figure>
+          </div>
+          <div class="back">
+            <figcaption>
+              <h2>Tamoxifen</h2>
+              <p>Drug for Breast Cancer.</p>
+            </figcaption>
+          </div>
+        </div>
+
+
+        <div class="product">
+          <div class="front">
+            <figure>
+              <img src="images/acetaminophen-bottle-sherry-yates-youngscience-photo-library.jpg" alt="Product 4">
+            </figure>
+          </div>
+
+          <div class="back">
+            <figcaption>
+              <h2>Acetaminophen</h2>
+              <p>A common pain reliever and fever reducer.</p>
+            </figcaption>
+          </div>
+        </div>
+
+
+
+        <div class="product">
+          <div class="front">
+            <figure>
+              <img src="images/pharmacist-with-diabetes-drug-mark-thomas.jpg" alt="Product 5">
+            </figure>
+          </div>
+
+          <div class="back">
+            <figcaption>
+              <h2>Trajenta Drugs</h2>
+              <p>A Medication For Treating Diabetes.</p>
+            </figcaption>
+          </div>
+
+        </div>
+
+
+        <div class="product">
+          <div class="front">
+            <figure>
+              <img src="images/1-tamiflu-influenza-drug-mark-thomasscience-photo-library.jpg" alt="Product 6">
+            </figure>
+          </div>
+
+          <div class="back">
+            <figcaption>
+              <h2>Tamiflu</h2>
+              <p>A medication used to treat influenza (the flu).</p>
+            </figcaption>
+          </div>
+        </div>
+
+
+
+        <div class="product">
+          <div class="front">
+            <figure>
+              <img src="images/1-vitamin-d-pills-in-sun-light-medicine-and-pharmacy-michal-bednarek.jpg"
+                alt="Product 7">
+            </figure>
+          </div>
+
+          <div class="back">
+            <figcaption>
+              <h2>Vitamin D Pills</h2>
+              <p>Essential for maintaining healthy bones and immune function.</p>
+            </figcaption>
+          </div>
+        </div>
+
+
+        <div class="product">
+          <div class="front">
+            <figure>
+              <img src="images/1-pills-spilling-from-bottle-digicomphotoscience-photo-library.jpg" alt="Product 8">
+            </figure>
+          </div>
+          <div class="back">
+            <figcaption>
+              <h2>Pills Spilling from Bottle</h2>
+              <p>A visual representation of various pills and medications.</p>
+            </figcaption>
+          </div>
+        </div>
+
+
+        <div class="product">
+          <div class="front">
+            <figure>
+              <img src="images/8-prescription-sherry-yates-youngscience-photo-library.jpg" alt="Prescription">
+            </figure>
+          </div>
+          <div class="back">
+            <figcaption>
+
+              <p>A visual representation of a prescription medication.</p>
+            </figcaption>
+          </div>
+        </div>
+      </div>
+
+  </section>
+
+  <div class="card-container">
+    <div class="card">
+      <div class="front">
+        <h2>front side</h2>
+      </div>
+      <div class="back">
+        <h2>back side</h2>
+        <p>this is the back side of the card</p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="card">
+    <div class="image-box">
+      <img src="images/1-alli-weight-loss-drug-mark-thomasscience-photo-library.jpg" alt="">
+    </div>
+
+    <div class="content">
+      <h2>alli weight loss</h2>
+      <p>description</p>
+    </div>
+  </div>
+
+
+
+
+  <footer>
+
+    <div class="footer-logo">
+      <i class="fa-solid fa-prescription-bottle-medical"></i>
+      <h1>APPEX<sub>PHARMACY</sub></h1>
+      <br>
+      <p>Your Health, Our Priority</p>
+    </div>
+
+    <div class="footer-contact">
+      <h2>Contact Us</h2>
+      <br>
+      <p>Email: <a href="mailto:info@appexpharmacy.com">info@appexpharmacy.com</a></p>
+    </div>
+
+    <div class="footer-contact">
+      <h2>Phone</h2>
+      <br>
+      <p>Phone: <a href="tel:+1234567890">+1 234 567 890</a></p>
+
+    </div>
+
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+
+
+    <div class="social-media">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+    </div>
+    <p>Designed By Okon Abasifreke</p>
+    <p>&copy; 2025 Medicine Store. All rights reserved.</p>
+
+    <a href="#">Back to top</a>
+
+
+
+  </footer>
+
+</body>
+
+</html>
