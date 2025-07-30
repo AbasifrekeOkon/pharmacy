@@ -231,10 +231,18 @@ textarea{
   top: 10px;
   position: relative;
   left: 0%;
+  animation: but 2s ease-in-out 0.5s infinite;
  
 }
 
-
+@keyframes but{
+  from{
+    background-color: var(--container-color);
+  }
+  to{
+    background-color: var(--text-color);
+  }
+}
  .en{
 
  width :3rem

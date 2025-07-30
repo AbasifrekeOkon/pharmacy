@@ -344,7 +344,12 @@ figcaption {
    background-color: var(--background-color);
   box-shadow: 0 2px 12px rgba(0,0,0,0.1);
   border: 1px solid #0077ff;
-
+ animation: transform;
+  animation-duration: 2s;
+  animation-name: vase;
+  animation-delay: 0.5s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
 }
 #sect4 h1 {
   text-align: center;
@@ -358,9 +363,17 @@ figcaption {
   width: 100%;
   margin: 0 auto;
   padding: 0 10px;
+  
  
 }
-
+@keyframes vase{
+  from{
+    background-color: var(--background-color);
+  }
+  to{
+    background-color: var(--text-color);
+  }
+}
 .sect4 p {
   font-size: 1.6rem;
   color: #0077ff;
@@ -448,7 +461,16 @@ figcaption{
   padding: 60px 0 40px 0;
   width: 100%;
   justify-content: center;
-  
+ 
+}
+
+@keyframes case{
+  from{
+    background-color: var(--text-color);
+  }
+  to{
+    background-color: var(--background-color);
+  }
 }
 
 #sect6 h1 {
@@ -468,6 +490,13 @@ figcaption{
   border: 1px solid #0077ff;
   box-shadow: 0 2px 12px rgba(0,0,0,0.1);
   height: 30%;
+  animation: transform ;
+  animation-timing-function: ease-in-out;
+  animation-name: case;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-delay: 0.5s;
+  
 }
 
 .sect6 button {
