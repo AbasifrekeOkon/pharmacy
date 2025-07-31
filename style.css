@@ -1,14 +1,42 @@
-
-*{
+* {
   margin: 0%;
   padding: 0%;
   overflow: hidden;
   box-sizing: border-box;
- 
- 
 }
-.navba{
-  padding-right: 10%;
+
+body {
+  overflow-y: auto;
+  height: auto;
+}
+
+header {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 80px;
+  transition: background-color 0.3s ease;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --text-color: #fff;
+  --background-color: #002147;
+  --header-color: #0077ff;
+  --primary-color: green;
+  --secondary-color: #555;
 }
 .dropdown-menu {
   display: none;
@@ -24,11 +52,9 @@
   display: block;
 }
 
-
 .dropdown-menu li {
   padding: 10px;
   border-bottom: 1px solid #ccc;
-
 }
 
 .dropdown-menu li:last-child {
@@ -38,55 +64,29 @@
 .dropdown-menu a {
   text-decoration: none;
   color: #fff;
-  
 }
 
 .dropdown-menu a:hover {
   color: #007bff;
 }
 
-:root {
-
-  --container-color: #0077ff;
-  --background-color:#002147;
-  --text-color: #000330;
-}
-html, body {
-  height: auto;
- 
-  overflow-y: auto;
-}
-
-header{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin: 30px 20px;
-  width: 100%;
-
-  
-}
-.navbar{
+.navbar {
   color: #0077ff;
-  
   font-weight: bold;
   font-family: monospace;
-
   font-size: 2rem;
-
 }
-.navbar i{
-font-size: 2.7rem;
+.navbar i {
+  font-size: 2.7rem;
   color: red;
   margin-right: 10px;
 }
-ul{
+ul {
   list-style: none;
   display: flex;
   gap: 40px;
   margin-right: 20px;
 }
-
 
 ul li a {
   color: #0077ff;
@@ -97,7 +97,7 @@ ul li a {
   transition: color 0.3s;
 }
 ul li a::after {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   bottom: 0;
@@ -115,57 +115,63 @@ ul li a:hover::after {
   transform: scaleX(1.5);
   transform-origin: left;
 }
-  
 
-
-#sect1{
+#sect1 {
   animation: slider 20s linear infinite;
-  background-size: 100% 100%;
-  height: 30rem; width: 100%;
+  background-size: 100%;
+  height: 30rem;
+  width: 100%;
   background-blend-mode: multiply;
   background-color: #22222277;
   height: 67vh;
-
+  position: relative;
+  top: 9%;
 }
-
-
 
 @keyframes slider {
-  0%{background-image: url(images/3-pharmacist-smiling-in-pharmacy-gorodenkoff-productionsscience-photo-library.jpg);}
-  25%{background-image: url(images/4-pharmacist-smiling-in-pharmacy-gorodenkoff-productionsscience-photo-library.jpg);}
-  50%{background-image: url(images/3-pharmacist-advising-female-customer-gorodenkoff-productionsscience-photo-library.jpg);}
-  100%{background-image: url(images/3-pharmacist-advising-female-customer-gorodenkoff-productionsscience-photo-library.jpg);}
+  0% {
+    background-image: url(images/3-pharmacist-smiling-in-pharmacy-gorodenkoff-productionsscience-photo-library.jpg);
+  }
+  25% {
+    background-image: url(images/4-pharmacist-smiling-in-pharmacy-gorodenkoff-productionsscience-photo-library.jpg);
+  }
+  50% {
+    background-image: url(images/3-pharmacist-advising-female-customer-gorodenkoff-productionsscience-photo-library.jpg);
+  }
+  100% {
+    background-image: url(images/3-pharmacist-advising-female-customer-gorodenkoff-productionsscience-photo-library.jpg);
+  }
 }
 
-.text{
+.text {
   font-size: 24px;
   font-family: monospace;
   white-space: nowrap;
   border-left: 2px solid black;
 }
 
-.sect1{
+.sect1 {
   position: relative;
   left: 7%;
   font-size: 30px;
   color: rgb(2, 2, 110);
   top: 35%;
 }
-.subsect1 p{
+.subsect1 p {
   font-size: 30px;
-  color: rgb(2, 2, 110);
+  color: var(--text-color);
   font-family: monospace;
 }
-.text{
+.text {
   position: relative;
   top: 30%;
   left: 0%;
-    color: #fff;
+  color: #fff;
   text-shadow: 2px 2px 8px #000;
 }
 
-button{
- background-color: #0077ff;
+button {
+  background-color: #0077ff;
   color: #fff;
   padding: 12px 24px;
   font-size: 1.2rem;
@@ -173,7 +179,7 @@ button{
   border: none;
   transition: background-color 0.3s ease;
   position: relative;
-  left: 40%;
+  left: 33%;
   margin-top: 6rem;
   animation: transfer;
   animation-timing-function: ease-in-out;
@@ -181,19 +187,19 @@ button{
   animation-name: but;
   animation-iteration-count: infinite;
   animation-delay: 0s;
-
 }
 
-@keyframes but{
-  from{
-    background-color: #000330;
+@keyframes but {
+  from {
+    background-color: #fff;
   }
-  to{
-    background-color: #007bff;
+  to {
+    background-color: var(--secondary-color);
   }
 }
-button a{
-text-decoration: none;}
+button a {
+  text-decoration: none;
+}
 button:hover {
   background-color: #005bb5;
   color: #fff;
@@ -201,13 +207,18 @@ button:hover {
   transition: all 0.3s ease-in-out;
 }
 button::after {
-  content: '';
+  content: "";
   position: absolute;
   top: -50%;
   left: -50%;
   width: 200%;
   height: 200%;
-  background: linear-gradient(120deg, rgba(255,255,255,0) 60%, rgba(255,255,255,0.7) 70%, rgba(255,255,255,0) 80%);
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 60%,
+    rgba(255, 255, 255, 0.7) 70%,
+    rgba(255, 255, 255, 0) 80%
+  );
   transform: translateX(-100%) rotate(25deg);
   pointer-events: none;
 }
@@ -229,13 +240,8 @@ button:hover::after {
 }
 
 /* section two */
-#sect2{
-  background-color: var(--background-color);
-  height: auto;
-  width: 100%;
-  padding: 60px 0;
-}
-.worker{
+
+.worker {
   min-height: 30rem;
   width: 100%;
   display: flex;
@@ -243,39 +249,113 @@ button:hover::after {
   align-items: center;
   gap: 40px;
   padding: 60px 0;
- 
+  position: relative;
+  top: 10%;
 }
-#cab{
+
+#cab {
   font-size: 1.3rem;
-  
 }
 
 figure img {
- 
   height: auto;
   border-radius: 10px;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
   margin-bottom: 16px;
 }
 
 figcaption {
   text-align: center;
-  background-color: var(--container-color);
   padding: 10px 16px;
   border-radius: 8px;
   font-size: 1.1rem;
-  /* width: 100%; */
-  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-top: 8px;
 }
 
-
 /* section three */
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
 
-#sect3{
-  background-color:var(--background-color) ;
+.service {
+  margin: 20px;
+  width: calc(33.33% - 40px);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.service figure {
+  margin: 0;
+}
+.service img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.service figcaption {
+  padding: 20px;
+  background-color: #f7f7f7;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.service h2 {
+  margin-top: 0;
+}
+
+.services {
+  position: relative;
+  width: 300px; /* adjust the width to fit your image */
+  height: 200px; /* adjust the height to fit your image */
+}
+
+.service img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s;
+}
+.service .text {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.service:hover img {
+  opacity: 0;
+}
+
+.service:hover .text {
+  opacity: 1;
+}
+.service {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.service:hover .text {
+  opacity: 1;
+}
+/* #sect3 {
+  background-color: var(--text-color);
   height: auto;
   width: 100%;
   padding: 60px 0;
+  position: relative;
+  top: 10%;
 }
 #sect3 h1 {
   text-align: center;
@@ -283,7 +363,7 @@ figcaption {
   font-size: 2.5rem;
   margin-bottom: 40px;
   text-decoration: underline;
-} 
+}
 .services {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -297,13 +377,13 @@ figcaption {
   align-items: center;
   /* background:var(--container-color); */
   border-radius: 16px;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
   padding: 20px 12px 18px 12px;
   transition: transform 0.2s, box-shadow 0.2s;
 }
 .service figure:hover {
   transform: translateY(-8px) scale(1.03);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.13);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
 }
 .service figure img {
   /* max-width: 120px; */
@@ -312,16 +392,15 @@ figcaption {
   object-fit: cover;
   border-radius: 12px;
   margin-bottom: 14px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 .service figcaption {
   text-align: center;
   padding: 10px 8px 6px 8px;
   border-radius: 8px;
   font-size: 1.4rem;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
   margin-top: 4px;
-
 }
 
 .service figcaption h2 {
@@ -334,17 +413,16 @@ figcaption {
   font-size: 1.2rem;
   color: var(--secondary-color);
   line-height: 1.4;
-}
-
+} */
 
 /* section four */
 
 #sect4 {
   width: 100%;
-   background-color: var(--background-color);
-  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  background-color: var(--background-color);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
   border: 1px solid #0077ff;
- animation: transform;
+  animation: transform;
   animation-duration: 2s;
   animation-name: vase;
   animation-delay: 0.5s;
@@ -357,20 +435,17 @@ figcaption {
   margin-bottom: 28px;
   font-size: 1.8rem;
   text-decoration: underline;
-
 }
 .sect4 {
   width: 100%;
   margin: 0 auto;
   padding: 0 10px;
-  
- 
 }
-@keyframes vase{
-  from{
+@keyframes vase {
+  from {
     background-color: var(--background-color);
   }
-  to{
+  to {
     background-color: var(--text-color);
   }
 }
@@ -381,8 +456,6 @@ figcaption {
   margin-bottom: 20px;
 }
 
-
-
 /* section five */
 #sect5 {
   background: var(--background-color);
@@ -390,9 +463,7 @@ figcaption {
   width: 100%;
   justify-content: center;
   padding-top: 100px;
-  
 }
-
 
 #sect5 h1 {
   text-align: center;
@@ -406,32 +477,30 @@ figcaption {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: var(--background-color);
+  /* background: var(--background-color); */
   border-radius: 16px;
   transition: transform 0.2s, box-shadow 0.2s;
 }
 .product figure:hover {
   transform: translateY(-8px) scale(1.03);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.13);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
 }
 
-.products{
+.products {
   display: flex;
   flex-wrap: wrap;
- padding-top: 70px;
+  padding-top: 70px;
   gap: 24px 0;
 }
 
 .product {
   background: var(--background-color);
   border-radius: 12px;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
   padding: 20px;
   margin: 10px;
   width: 30rem;
   margin: auto;
-
- 
 }
 
 .product h2 {
@@ -439,64 +508,45 @@ figcaption {
   color: var(--primary-color);
   margin-bottom: 8px;
   /* text-decoration: underline; */
-} 
+}
 
 .product p {
   font-size: 1.2rem;
-  color:var(--secondary-color);
+  color: var(--secondary-color);
   line-height: 1.4;
   margin-bottom: 12px;
 }
 
-figcaption{
+figcaption {
   width: 100%;
 }
-
-
 
 /* section 6 */
 
 #sect6 {
-  background: var(--background-color);
-  padding: 60px 0 40px 0;
+  padding: 0;
   width: 100%;
   justify-content: center;
- 
+  height: 50vh;
 }
 
-@keyframes case{
-  from{
-    background-color: var(--text-color);
-  }
-  to{
-    background-color: var(--background-color);
-  }
-}
-
-#sect6 h1 {
+.sect6 h1 {
   text-align: center;
-    color: var(--container-color);
+  color: var(--container-color);
   margin-bottom: 32px;
   font-size: 2.2rem;
   letter-spacing: 1px;
   padding-top: 2rem;
   text-decoration: underline;
+  position: relative;
 }
 .sect6 {
   width: 100%;
   margin: 0 auto;
-  padding: 0 10px;
   background-color: var(--background-color);
   border: 1px solid #0077ff;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
-  height: 30%;
-  animation: transform ;
-  animation-timing-function: ease-in-out;
-  animation-name: case;
-  animation-duration: 2s;
-  animation-iteration-count: infinite;
-  animation-delay: 0.5s;
-  
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
 }
 
 .sect6 button {
@@ -508,11 +558,10 @@ figcaption{
   border: none;
   cursor: pointer;
   transition: background-color 0.3s ease;
-  bottom: 20px;
+  bottom: 60px;
   position: relative;
-  left: 45%;
+  left: 0%;
 }
-
 
 .sect6 button:hover {
   background-color: #005bb5;
@@ -520,14 +569,17 @@ figcaption{
 
 .sect6 p {
   font-size: 1.3rem;
-  color:#0077ff;
-  line-height: 1.6;
+  color: #0077ff;
+  line-height: 1.9rem;
   margin-bottom: 20px;
+  width: 80%;
+  position: relative;
+  left: 10%;
 }
 
 /* section seven */
 #sect7 {
-  background:var(--background-color);
+  background: var(--background-color);
   padding: 60px 0 40px 0;
   width: 100%;
   justify-content: center;
@@ -544,7 +596,7 @@ figcaption{
   text-decoration: underline;
 }
 
-#sect7 p{
+#sect7 p {
   font-size: 1.3rem;
   color: #002147;
   line-height: 1.6rem;
@@ -564,7 +616,7 @@ figcaption{
 .customer-reviews figure img {
   background: #fff;
   border-radius: 16px;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
   padding: 20px;
   transition: transform 0.2s, box-shadow 0.2s;
   width: 100%;
@@ -572,39 +624,35 @@ figcaption{
 
 .customer-reviews figure img:hover {
   transform: translateY(-8px) scale(1.03);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.13);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
 }
 
-.customer{
+.customer {
   display: flex;
 }
 
-.customer-reviews h2{
+.customer-reviews h2 {
   font-size: 1.7rem;
   color: #007;
   margin-bottom: 8px;
-
 }
-figcaption{
+figcaption {
   text-align: center;
   color: #222;
   background: #0077ff;
   padding: 10px 8px 6px 8px;
   border-radius: 8px;
   font-size: 1.1rem;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 }
 
-     
 /* section eight */
-#sect8{
+#sect8 {
   background: var(--background-color);
   padding: 60px 0 40px 0;
   width: 100%;
   justify-content: center;
   text-align: center;
-  
-
 }
 
 #sect8 h1 {
@@ -615,7 +663,7 @@ figcaption{
   letter-spacing: 1px;
   text-decoration: underline;
 }
-#sect8 p{
+#sect8 p {
   font-size: 1.3rem;
   color: #002147;
   line-height: 1.6rem;
@@ -629,21 +677,18 @@ figcaption{
   padding: 0 10px;
   background-color: var(--container-color);
   border-radius: 12px;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
-   transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
   width: 100%;
   padding-top: 2rem;
 }
 
-
-
 .rating:hover {
   transform: translateY(-8px) scale(1.03);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.13);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
 }
 
-
-.sect8{
+.sect8 {
   display: flex;
   justify-content: space-evenly;
   text-align: center;
@@ -663,7 +708,6 @@ figcaption{
   color: #0077ff;
   margin-bottom: 12px;
 }
-
 
 /* section nine */
 #sect9 {
@@ -690,30 +734,25 @@ figcaption{
   margin-bottom: 20px;
 }
 
-.sect9 ul{
+.sect9 ul {
   display: flex;
   justify-content: center;
   gap: 20px;
   padding: 0;
   list-style: none;
-
 }
 
 .sect9 ul li {
   border-radius: 12px;
   padding: 10px 20px;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s, box-shadow 0.2s;
-  
-  
-} 
-
+}
 
 .sect9 ul li:hover {
   transform: translateY(-8px) scale(1.03);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.13);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
 }
-
 
 footer {
   background: var(--background-color);
@@ -721,49 +760,46 @@ footer {
   text-align: center;
   color: #666;
   font-size: 1.2rem;
-  display: grid;
-  grid-template-areas:
-    "logo contact"
-    "social social";
-    padding: 60px 10px 60px 10px;
-    border: 2px solid #0077ff ;
+  display: flex;
+  justify-content: space-evenly;
+  border: 2px solid #0077ff;
 }
 
-.footer-logo h1{
+.footer-logo h1 {
   grid-area: logo;
   font-size: 1.8rem;
   color: #0077ff;
 }
-.footer-logo i{
-font-size: 2.7rem;
+.footer-logo i {
+  font-size: 2.7rem;
   color: red;
   margin-right: 10px;
 }
-.footer-contact h2{
+.footer-contact h2 {
   grid-area: contact;
   font-size: 2.2rem;
   color: #0077ff;
 }
 
-.social-media a{
-  grid-area: social;
+.social-media a {
   display: flex;
   justify-content: center;
   gap: 20px 20px;
   margin-top: 20px;
   font-size: 1.7rem;
-   text-decoration: none;
+  text-decoration: none;
+  flex-direction: row;
 }
 .social-media a {
   color: #0077ff;
   transition: color 0.3s ease;
- 
 }
 .social-media a:hover {
   color: #005bb5;
 }
 
-.footer-contact h2,p {
+.footer-contact h2,
+p {
   margin: 0;
   font-size: 1.6rem;
 }

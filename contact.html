@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>contact page</title>
-  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="style.css">
   <script src="javascript.js"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
 </head>
@@ -17,7 +17,7 @@
       <i class="fa-solid fa-prescription-bottle-medical"></i>
     </div>
 
-    
+
     <ul>
       <li><a href="index.html">HOME</a></li>
       <li><a href="contact.html">CONTACT</a></li>
@@ -26,8 +26,8 @@
       <li><a href="products.html">PRODUCTS</a></li>
 
     </ul>
-  
-     <nav class="navba">
+
+    <nav class="navba">
       <ul>
         <li class="dropdown">
           <a href="#" class="dropdown-toggle"><i class="fa-solid fa-list"></i></a>
@@ -41,7 +41,7 @@
     </nav>
 
   </header>
-
+  <!-- 
   <section id="write-up">
     <div class="write-up">
 
@@ -54,15 +54,15 @@
 
     </div>
   </section>
-
+ -->
 
 
   <div class="hero">
     <h1>Welcome to APPEX<sub>Pharmacy</sub></h1>
     <p>Your health is our priority. Contact us for any inquiries or assistance.</p>
   </div>
-   
-  
+
+
   <div class="contact">
     <h1>Contact Us</h1>
     <p>We would love to hear from you! Please fill out the form below to get in touch with us.</p>
@@ -73,16 +73,20 @@
       <label for="email">Email:</label>
       <input type="email" id="email" placeholder="Enter your email" name="email" required><br>
       <br><br><br>
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+      <br><br><br>
       <div class="forget">
         <input type="checkbox" class="en">
         <div class="for"> <a href="#">Forgotten password?</a><br></div>
         <div class="for"> <a href="#">Create New Account</a><br></div>
       </div>
       <br><br><br>
-        
+
       <textarea id="message" name="message" placeholder="Write us a message" rows="4" required></textarea><br>
 
       <button type="submit" id="button">Send Message</button>
+      <p id="error-message"></p>
     </form>
   </div>
 
@@ -111,6 +115,17 @@
 
   </section>
 
+  <div class="card-container">
+    <div class="card">
+      <div class="front">
+        <h2>Front Side</h2>
+      </div>
+      <div class="back">
+        <h2>Back Side</h2>
+        <p>This is the back side of the card</p>
+      </div>
+    </div>
+  </div>
 
 
   <footer>
@@ -159,6 +174,9 @@
 
 
   </footer>
+
+
+
 </body>
 
 </html>
