@@ -5,6 +5,7 @@
   box-sizing: border-box;
 }
 
+/* == this is for home page CSS */
 body {
   overflow-y: auto;
   height: auto;
@@ -35,7 +36,6 @@ body {
   --text-color: #fff;
   --background-color: #002147;
   --header-color: #0077ff;
-  --primary-color: green;
   --secondary-color: #555;
 }
 .dropdown-menu {
@@ -71,14 +71,14 @@ body {
 }
 
 .navbar {
-  color: #0077ff;
+  color: var(--text-color);
   font-weight: bold;
   font-family: monospace;
   font-size: 2rem;
 }
 .navbar i {
   font-size: 2.7rem;
-  color: red;
+  color: var(--text-color);
   margin-right: 10px;
 }
 ul {
@@ -89,7 +89,7 @@ ul {
 }
 
 ul li a {
-  color: #0077ff;
+  color: var(--text-color);
   text-decoration: none;
   font-size: 1.4rem;
   position: relative;
@@ -255,6 +255,7 @@ button:hover::after {
 
 #cab {
   font-size: 1.3rem;
+  color: var(--text-color);
 }
 
 figure img {
@@ -273,332 +274,179 @@ figcaption {
   margin-top: 8px;
 }
 
-/* section three */
-.services {
-  display: flex;
-  flex-wrap: wrap;
+figcaption h1 {
+  color: var(--text-color);
+}
+
+/* section for services */
+
+/* Here's the CSS to style the service cards: */
+.service-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 10px 10px;
   justify-content: center;
+  align-items: center;
+  padding-top: 4%;
 }
 
+.service-card,
 .service {
-  margin: 20px;
-  width: calc(33.33% - 40px);
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-}
-
-.service figure {
-  margin: 0;
-}
-.service img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  border-top-left-radius: 10px;
-  border-top-right-radius: 10px;
-}
-
-.service figcaption {
-  padding: 20px;
-  background-color: #f7f7f7;
-  border-bottom-left-radius: 10px;
-  border-bottom-right-radius: 10px;
-}
-
-.service h2 {
-  margin-top: 0;
-}
-
-.services {
   position: relative;
-  width: 300px; /* adjust the width to fit your image */
-  height: 200px; /* adjust the height to fit your image */
 }
-
-.service img {
+.service-card {
+  width: 100%;
+  height: 40vh;
+  margin: auto;
+}
+.text p {
+  width: 100%;
+}
+.service-card img.front,
+.service img.front {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: opacity 0.5s;
 }
+.service-card .text,
 .service .text {
   position: absolute;
-  bottom: 0;
+  top: 0;
   left: 0;
   width: 100%;
+  height: 100%;
   padding: 10px;
-  background-color: rgba(0, 0, 0, 0.5);
+  background-color: rgba(0, 0, 0, 0.7);
   color: #fff;
   opacity: 0;
   transition: opacity 0.5s;
+  font-size: 14px;
+  overflow-y: auto;
 }
 
-.service:hover img {
+.service-card .text h2,
+.service .text h2 {
+  font-size: 26px;
+  margin-top: 0;
+}
+
+.service-card .text p,
+.service .text p {
+  font-size: 24px;
+}
+
+.service-card .text,
+.service .text {
+  position: absolute;
+  top: 40%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 40px;
+  background-color: var(--secondary-color);
+  color: #fff;
   opacity: 0;
-}
-
-.service:hover .text {
-  opacity: 1;
-}
-.service {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  padding: 20px;
-}
-
-.service:hover .text {
-  opacity: 1;
-}
-/* #sect3 {
-  background-color: var(--text-color);
-  height: auto;
-  width: 100%;
-  padding: 60px 0;
-  position: relative;
-  top: 10%;
-}
-#sect3 h1 {
+  transition: opacity 0.5s;
   text-align: center;
-  color: #0077ff;
-  font-size: 2.5rem;
-  margin-bottom: 40px;
-  text-decoration: underline;
-}
-.services {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 32px;
-  padding: 30px 20px;
 }
 
-.service figure {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  /* background:var(--container-color); */
-  border-radius: 16px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
-  padding: 20px 12px 18px 12px;
-  transition: transform 0.2s, box-shadow 0.2s;
+.service-card:hover img.front,
+.service:hover img.front {
+  opacity: 0.5; /* Dim the front image */
 }
-.service figure:hover {
-  transform: translateY(-8px) scale(1.03);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
+
+.service-card:hover .text,
+.service:hover .text {
+  opacity: 1; /* Show the text */
 }
-.service figure img {
-  /* max-width: 120px; */
-  width: 100%;
-  height: 30vh;
-  object-fit: cover;
-  border-radius: 12px;
-  margin-bottom: 14px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-}
-.service figcaption {
+
+#service h1 {
   text-align: center;
-  padding: 10px 8px 6px 8px;
-  border-radius: 8px;
-  font-size: 1.4rem;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
-  margin-top: 4px;
+  padding-top: 8%;
+  font-size: 2rem;
+  
 }
-
-.service figcaption h2 {
-  font-size: 1.4rem;
-  margin-bottom: 6px;
-  color: var(--primary-color);
-}
-
-.service figcaption p {
-  font-size: 1.2rem;
-  color: var(--secondary-color);
-  line-height: 1.4;
-} */
 
 /* section four */
 
 #sect4 {
-  width: 100%;
-  background-color: var(--background-color);
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
-  border: 1px solid #0077ff;
-  animation: transform;
-  animation-duration: 2s;
-  animation-name: vase;
-  animation-delay: 0.5s;
-  animation-timing-function: ease-in-out;
-  animation-iteration-count: infinite;
+  position: sticky;
+  top: 100px;
+  background-color: #f7f7f7;
+  padding: 20px;
+  z-index: 1;
+  max-height: calc(100vh - 500px);
+  overflow-y: auto;
 }
 #sect4 h1 {
   text-align: center;
-  color: #0077ff;
-  margin-bottom: 28px;
-  font-size: 1.8rem;
-  text-decoration: underline;
 }
 .sect4 {
-  width: 100%;
-  margin: 0 auto;
-  padding: 0 10px;
-}
-@keyframes vase {
-  from {
-    background-color: var(--background-color);
-  }
-  to {
-    background-color: var(--text-color);
-  }
-}
-.sect4 p {
-  font-size: 1.6rem;
-  color: #0077ff;
-  line-height: 1.6;
-  margin-bottom: 20px;
+  padding: 20px;
 }
 
 /* section five */
-#sect5 {
-  background: var(--background-color);
-  padding: 60px 0 40px 0;
-  width: 100%;
-  justify-content: center;
-  padding-top: 100px;
-}
 
 #sect5 h1 {
   text-align: center;
-  color: #0077ff;
-  margin-bottom: 32px;
-  font-size: 2.2rem;
-  letter-spacing: 1px;
-  text-decoration: underline;
 }
-.product figure {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  /* background: var(--background-color); */
-  border-radius: 16px;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-.product figure:hover {
-  transform: translateY(-8px) scale(1.03);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
-}
-
 .products {
   display: flex;
-  flex-wrap: wrap;
-  padding-top: 70px;
-  gap: 24px 0;
+  width: fit-content;
+  animation: translateX 60s linear infinite;
 }
 
 .product {
-  background: var(--background-color);
-  border-radius: 12px;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
-  padding: 20px;
-  margin: 10px;
-  width: 30rem;
-  margin: auto;
+  margin: 20px;
+  width: 400px;
+  height: 60vh;
+  flex-shrink: 0;
 }
 
-.product h2 {
-  font-size: 1.6rem;
-  color: var(--primary-color);
-  margin-bottom: 8px;
-  /* text-decoration: underline; */
+.product img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
 }
-
-.product p {
-  font-size: 1.2rem;
-  color: var(--secondary-color);
-  line-height: 1.4;
-  margin-bottom: 12px;
+@keyframes translateX {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
 }
-
 figcaption {
-  width: 100%;
+  height: 80px;
+}
+figcaption h2 {
+  color: var(--text-color);
 }
 
-/* section 6 */
-
-#sect6 {
-  padding: 0;
-  width: 100%;
-  justify-content: center;
-  height: 50vh;
-}
-
-.sect6 h1 {
-  text-align: center;
-  color: var(--container-color);
-  margin-bottom: 32px;
-  font-size: 2.2rem;
-  letter-spacing: 1px;
-  padding-top: 2rem;
-  text-decoration: underline;
-  position: relative;
-}
-.sect6 {
-  width: 100%;
-  margin: 0 auto;
-  background-color: var(--background-color);
-  border: 1px solid #0077ff;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
-  text-align: center;
-}
-
-.sect6 button {
-  background-color: #0077ff;
-  color: #fff;
-  padding: 12px 24px;
-  font-size: 1.2rem;
-  border-radius: 6px;
-  border: none;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-  bottom: 60px;
-  position: relative;
-  left: 0%;
-}
-
-.sect6 button:hover {
-  background-color: #005bb5;
-}
-
-.sect6 p {
-  font-size: 1.3rem;
-  color: #0077ff;
-  line-height: 1.9rem;
-  margin-bottom: 20px;
-  width: 80%;
-  position: relative;
-  left: 10%;
-}
-
-/* section seven */
+/* ==section 7== */
 #sect7 {
-  background: var(--background-color);
   padding: 60px 0 40px 0;
   width: 100%;
   justify-content: center;
   text-align: center;
   box-sizing: border-box;
+  padding-top: 4%;
 }
 
 #sect7 h1 {
   text-align: center;
-  color: #0077ff;
   margin-bottom: 32px;
-  font-size: 2.2rem;
+  font-size: 1.5rem;
   letter-spacing: 1px;
-  text-decoration: underline;
 }
 
 #sect7 p {
-  font-size: 1.3rem;
-  color: #002147;
+  font-size: 1.7rem;
   line-height: 1.6rem;
   margin-bottom: 20px;
 }
@@ -638,17 +486,20 @@ figcaption {
 }
 figcaption {
   text-align: center;
-  color: #222;
-  background: #0077ff;
+  color: var(--text-color);
+ background-color: var(--secondary-color);
   padding: 10px 8px 6px 8px;
   border-radius: 8px;
   font-size: 1.1rem;
+  height: 100px;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 }
 
+/* section 6 */
+
 /* section eight */
 #sect8 {
-  background: var(--background-color);
+  background-attachment: fixed;
   padding: 60px 0 40px 0;
   width: 100%;
   justify-content: center;
@@ -657,17 +508,15 @@ figcaption {
 
 #sect8 h1 {
   text-align: center;
-  color: #0077ff;
   margin-bottom: 32px;
-  font-size: 2.2rem;
+  font-size: 1.7rem;
   letter-spacing: 1px;
-  text-decoration: underline;
 }
 #sect8 p {
-  font-size: 1.3rem;
-  color: #002147;
+  font-size: 1.8rem;
   line-height: 1.6rem;
   margin-bottom: 20px;
+  color: #fff;
 }
 
 .rating {
@@ -681,6 +530,7 @@ figcaption {
   transition: transform 0.2s, box-shadow 0.2s;
   width: 100%;
   padding-top: 2rem;
+  background-color: var(--secondary-color);
 }
 
 .rating:hover {
@@ -698,38 +548,38 @@ figcaption {
 
 .rating h2 {
   font-size: 2.5rem;
-  color: #007;
   margin-bottom: 8px;
-  /* text-decoration: underline; */
 }
-
+.rating i{
+  color: var(--text-color);
+}
 .rating p {
   font-size: 1.5rem;
   color: #0077ff;
   margin-bottom: 12px;
 }
 
+
+
 /* section nine */
 #sect9 {
-  background: var(--background-color);
+
   padding: 60px 0 40px 0;
   width: 100%;
   justify-content: center;
   text-align: center;
+  padding-top: 9%;
 }
 
 #sect9 h1 {
   text-align: center;
-  color: #0077ff;
   margin-bottom: 32px;
-  font-size: 2.2rem;
+  font-size: 2rem;
   letter-spacing: 1px;
-  text-decoration: underline;
 }
 
 #sect9 p {
-  font-size: 1.3rem;
-  color: #002147;
+  font-size: 1.5rem;
   line-height: 1.6rem;
   margin-bottom: 20px;
 }
@@ -740,6 +590,7 @@ figcaption {
   gap: 20px;
   padding: 0;
   list-style: none;
+  
 }
 
 .sect9 ul li {
@@ -747,13 +598,27 @@ figcaption {
   padding: 10px 20px;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s, box-shadow 0.2s;
+  background-color: var(--secondary-color);
+  
 }
-
+ ul li{
+animation: gig 2s ease-in-out 0.5 infinite;
+}
+@keyframes gig{
+  from{
+    background-color: var(--secondary-color);
+  }
+  to{
+    background-color: var(--background-color);
+  }
+}
 .sect9 ul li:hover {
   transform: translateY(-8px) scale(1.03);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
 }
 
+
+/* footer section */
 footer {
   background: var(--background-color);
   padding: 20px 0;
@@ -768,17 +633,17 @@ footer {
 .footer-logo h1 {
   grid-area: logo;
   font-size: 1.8rem;
-  color: #0077ff;
+  color: var(--text-color);
 }
 .footer-logo i {
   font-size: 2.7rem;
-  color: red;
+  color: var(--text-color);
   margin-right: 10px;
 }
 .footer-contact h2 {
   grid-area: contact;
   font-size: 2.2rem;
-  color: #0077ff;
+  color: var(--text-color);
 }
 
 .social-media a {
@@ -791,7 +656,7 @@ footer {
   flex-direction: row;
 }
 .social-media a {
-  color: #0077ff;
+  color: var(--text-color);
   transition: color 0.3s ease;
 }
 .social-media a:hover {
@@ -802,12 +667,30 @@ footer {
 p {
   margin: 0;
   font-size: 1.6rem;
+  color: var(--text-color);
 }
-
+.fh{
+  color: red;
+}
 .footer-links {
   display: flex;
   justify-content: center;
   gap: 20px;
   margin-top: 0px;
   font-size: 1.7rem;
+}
+.footer-links a{
+  color:red ;
+  border-radius: 20px;
+  
+}
+.btn{
+  color: var(--text-color);
+  background-color: red;
+  position: relative;
+  
+}
+.btn:hover{
+  background-color: var(--text-color);
+  color: #000;
 }
