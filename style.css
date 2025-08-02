@@ -12,7 +12,7 @@ body {
 }
 
 header {
-  background-color: var(--header-color);
+  background-color: var(--secondary-color);
   color: var(--text-color);
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   position: fixed;
@@ -41,7 +41,7 @@ body {
 .dropdown-menu {
   display: none;
   position: absolute;
-  background-color: var(--background-color);
+  background-color: green;
   padding: 10px;
   border: 1px solid #ccc;
   width: 10%;
@@ -63,7 +63,7 @@ body {
 
 .dropdown-menu a {
   text-decoration: none;
-  color: #fff;
+  color: green;
 }
 
 .dropdown-menu a:hover {
@@ -71,7 +71,7 @@ body {
 }
 
 .navbar {
-  color: var(--text-color);
+  color: #000;
   font-weight: bold;
   font-family: monospace;
   font-size: 2rem;
@@ -81,6 +81,9 @@ body {
   color: red;
   margin-right: 10px;
 }
+.navba{
+  color: #000;
+}
 ul {
   list-style: none;
   display: flex;
@@ -89,7 +92,7 @@ ul {
 }
 
 ul li a {
-  color: var(--text-color);
+  color: #000;
   text-decoration: none;
   font-size: 1.4rem;
   position: relative;
@@ -277,7 +280,7 @@ figcaption {
 }
 
 figcaption h1 {
-  color: var(--text-color);
+  color: var(#000);
 }
 
 /* section for services */
@@ -303,6 +306,7 @@ figcaption h1 {
 }
 .text p {
   width: 100%;
+  color: #000;
 }
 .service-card img.front,
 .service img.front {
@@ -331,7 +335,7 @@ figcaption h1 {
 .service .text h2 {
   font-size: 26px;
   margin-top: 0;
-  color: var(--text-color);
+  color: #000;
 }
 
 .service-card .text p,
@@ -389,10 +393,16 @@ figcaption h1 {
   padding: 20px;
 }
 
+.sect4 p{
+  color: #000;
+}
 /* section five */
 
 #sect5 h1 {
   text-align: center;
+}
+#sect5{
+  padding-top: 5%;
 }
 .products {
   display: flex;
@@ -428,7 +438,7 @@ figcaption {
   height: 80px;
 }
 figcaption h2 {
-  color: var(--text-color);
+  color: #000;
 }
 
 /* ==section 7== */
@@ -484,12 +494,11 @@ figcaption h2 {
 
 .customer-reviews h2 {
   font-size: 1.7rem;
-  color: #007;
   margin-bottom: 8px;
 }
 figcaption {
   text-align: center;
-  color: var(--text-color);
+  color: #000;
  background-color: var(--secondary-color);
   padding: 10px 8px 6px 8px;
   border-radius: 8px;
@@ -497,7 +506,9 @@ figcaption {
   height: 100px;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 }
-
+#can{
+  color: #000;
+}
 /* section 6 */
 
 /* section eight */
@@ -519,9 +530,11 @@ figcaption {
   font-size: 1.8rem;
   line-height: 1.6rem;
   margin-bottom: 20px;
-  color: #fff;
+  color: green;
 }
-
+#reyt{
+  color: green;
+}
 .rating {
   width: 100%;
   margin: 0 auto;
@@ -553,8 +566,8 @@ figcaption {
   font-size: 2.5rem;
   margin-bottom: 8px;
 }
-.rating i{
-  color: var(--text-color);
+.fa-solid{
+  color: #000;
 }
 .rating p {
   font-size: 1.5rem;
@@ -602,23 +615,17 @@ figcaption {
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s, box-shadow 0.2s;
   background-color: var(--secondary-color);
+
   
 }
- ul li{
-animation: gig 2s ease-in-out 0.5 infinite;
-}
-@keyframes gig{
-  from{
-    background-color: var(--secondary-color);
-  }
-  to{
-    background-color: var(--background-color);
-  }
+.ben{
+  color: #000;
 }
 .sect9 ul li:hover {
   transform: translateY(-8px) scale(1.03);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
 }
+
 .back-to-top {
   position: fixed;
   bottom: 60px;
@@ -639,7 +646,7 @@ footer {
   background: var(--header-color);
   padding: 20px 0;
   text-align: center;
-  color: #666;
+  color: var(--secondary-color);
   font-size: 1.2rem;
   display: flex;
   justify-content: space-evenly;
@@ -649,17 +656,17 @@ footer {
 .footer-logo h1 {
   grid-area: logo;
   font-size: 1.8rem;
-  color: var(--text-color);
+  color: var(--secondary-color);
 }
 .footer-logo i {
   font-size: 2.7rem;
-  color: red;
+  color: green;
   margin-right: 10px;
 }
 .footer-contact h2 {
   grid-area: contact;
   font-size: 2.2rem;
-  color: var(--text-color);
+  color: var(--secondary-color);
 }
 
 .social-media a {
@@ -672,7 +679,7 @@ footer {
   flex-direction: row;
 }
 .social-media a {
-  color: var(--text-color);
+  color: green;
   transition: color 0.3s ease;
 }
 .social-media a:hover {
@@ -683,10 +690,10 @@ footer {
 p {
   margin: 0;
   font-size: 1.6rem;
-  color: var(--text-color);
+  color: var(--secondary-color);
 }
 .fh{
-  color: red;
+  color: #fff;
 }
 .footer-links {
   display: flex;
@@ -696,23 +703,17 @@ p {
   font-size: 1.7rem;
 }
 .footer-links a{
-  color:red ;
+  color:#fff;
   border-radius: 20px;
   
 }
-.btn{
-  color: var(--text-color);
-  background-color: red;
-  position: relative;
-  
-}
-.btn:hover{
-  background-color: var(--text-color);
-  color: #000;
+
+.footer-links a:hover{
+  color: #4CAF50;
 }
 
 
-/* --contact page-- */
+/* --contact page CSS-- */
 
 
 #contact{
@@ -737,6 +738,7 @@ p {
 .contact p {
   text-align: center;
   margin-bottom: 20px;
+  color: green;
 }
 
 .form-group {
@@ -783,6 +785,13 @@ p {
   margin-left: 20px;
   
 }
+.footer h1{
+  font-size: 1.9rem;
+}
+.privacy{
+  display: block;
+  gap: 30px;
+}
 
 .for a {
   text-decoration: none;
@@ -805,31 +814,48 @@ p {
   cursor: pointer;
   
 }
+.hen{
+  color: #fff;
+}
 
 #button:hover {
   background-color: #3e8e41;
 }
 
-.en ,.for{
-  font-size: 20px;
+.for{
+  font-size: 25px;
   text-decoration: underline;
 }
 
 
-/* .service CSS Section */
-.accordion {
-  background-color: #f0f0f0;
-  color: #444;
-  cursor: pointer;
-  padding: 18px;
-  width: 100%;
-  border: none;
-  text-align: left;
-  outline: none;
-  font-size: 15px;
-  transition: 0.4s;
+/* section for services */
+
+
+.sectan1{
+  padding-top: 10%;
+}
+.sectan1 .di, .fa{
+  color: green;
+  text-align: center;
+  font-size: 2rem;
 }
 
-.accordion:hover {
-  background-color
+.subsect1{
+  padding-top: 5%;
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.picture img{
+  border-radius: 20px 30px;
+}
+.writing h1{
+ color: green;
+}
+
+.writing p{
+  color: #000;
+  font-size: 1.3rem;
+  width: 70%;
 }

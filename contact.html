@@ -1,118 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>contact page</title>
-    <link rel="stylesheet" href="style.css" />
-    <script src="javascript.js"></script>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
-  </head>
 
-  <body>
-    <header>
-      <div class="navbar">
-        PHARMACY
-        <i class="fa-solid fa-prescription-bottle-medical"></i>
-      </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>contact page</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="javascript.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+</head>
 
+<body>
+  <header>
+    <div class="navbar">
+      PHARMACY
+      <i class="fa-solid fa-prescription-bottle-medical"></i>
+    </div>
+
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+      <li><a href="services.html">SERVICES</a></li>
+      <li><a href="about.html">ABOUT</a></li>
+      <li><a href="products.html">PRODUCTS</a></li>
+    </ul>
+
+    <nav class="navba">
       <ul>
-        <li><a href="index.html">HOME</a></li>
-        <li><a href="contact.html">CONTACT</a></li>
-        <li><a href="services.html">SERVICES</a></li>
-        <li><a href="about.html">ABOUT</a></li>
-        <li><a href="products.html">PRODUCTS</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle"><i class="fa-solid fa-list"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </li>
       </ul>
+    </nav>
+  </header>
 
-      <nav class="navba">
-        <ul>
-          <li class="dropdown">
-            <a href="#" class="dropdown-toggle"
-              ><i class="fa-solid fa-list"></i
-            ></a>
-            <ul class="dropdown-menu">
-              <li><a href="#">Privacy Policy</a></li>
-              <li><a href="#">Terms of service</a></li>
-              <li><a href="contact.html">Contact</a></li>
-            </ul>
-          </li>
-        </ul>
-      </nav>
-    </header>
+  <section id="contact">
 
-    <section id="contact">
-        
+    <div class="contact">
       <div class="contact">
-       <div class="contact">
-    <h1>Contact Us</h1>
-  <p>We would love to hear from you! Please fill out the form below to get in touch with us.</p>
-  <form action="#" method="post">
-    <div class="form-group">
-      <input type="text" id="name" name="name" required>
-      <label for="name">Name</label>
-    </div>
-    <div class="form-group">
-      <input type="email" id="email" name="email" required>
-      <label for="email">Email</label>
-    </div>
-    <div class="form-group">
-      <input type="password" id="password" name="password" required>
-      <label for="password">Password</label>
-    </div>
-    <div class="forget">
-      <input type="checkbox" class="en">
-      <div class="for">
-        <a href="#">Forgotten password?</a><br>
-      </div>
-      <div class="for">
-        <a href="#">Create New Account</a><br>
-      </div>
-    </div>
-    <div class="form-group">
-      <textarea id="message" name="message" rows="4" required></textarea>
-      <label for="message">Write us a message</label>
-    </div>
-    <button type="submit" id="button">Send Message</button>
-   
-  </form>
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you! Please fill out the form below to get in touch with us.</p>
+        <form action="#" method="post">
+          <div class="form-group">
+            <input type="text" id="name" name="name" required>
+            <label for="name">Name:</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" required>
+            <label for="email">Email:</label>
+          </div>
+          <div class="form-group">
+            <input type="password" id="password" name="password" required>
+            <label for="password">Password:</label>
+          </div>
+          <div class="forget">
+            <input type="checkbox">
+            <div class="for">
+              <a href="#">Forgotten password?</a><br>
+            </div>
+            <div class="for">
+              <a href="#">Create New Account</a><br>
+            </div>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <label for="message">Write us a message</label>
+          </div>
+          <button type="submit" id="button">Send Message</button>
 
-     
-        
-    </section>
+        </form>
 
-    <footer>
-      <div class="footer-logo">
-        <i class="fa-solid fa-prescription-bottle-medical"></i>
-        <h1>APPEX<sub>PHARMACY</sub></h1>
-        <br />
-        <p>Your Health, Our Priority</p>
-      </div>
 
-      <div class="footer-contact">
+
+  </section>
+
+  <footer id="footer">
+    <div class="footer">
+      <i class="fa-solid fa-prescription-bottle-medical"></i>
+      <h1>PHARMACY</h1>
+      
+      <p>Your Health, Our Priority</p>
+  <br>
+      <div class="footer">
         <h2>Contact Us</h2>
-        <br />
+        
         <p>
           Email:
-          <a href="mailto:info@appexpharmacy.com">info@appexpharmacy.com</a>
+          <a href="mailto:info@appexpharmacy.com" class="hen">info@appexpharmacy.com</a>
         </p>
       </div>
-
-      <div class="footer-contact">
+       <br>
+      <div class="footer">
         <h2>Phone</h2>
-        <br />
-        <p>Phone: <a href="tel:+1234567890">+1 234 567 890</a></p>
+        
+        <p>Phone: <a href="tel:+1234567890" class="hen">+1 234 567 890</a></p>
       </div>
+    </div>
 
+    <div class="privacy">
       <div class="footer-links">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms of Service</a>
         <a href="contact.html">Contact Us</a>
       </div>
-
-      <div class="social-media">
+       <!-- <br><br><br> -->
+      <div class="social">
         <a href="#"><i class="fa-brands fa-facebook"></i></a>
         <a href="#"><i class="fa-brands fa-twitter"></i></a>
         <a href="#"><i class="fa-brands fa-instagram"></i></a>
@@ -121,8 +118,9 @@
       </div>
       <p>Designed By Okon Abasifreke</p>
       <p>&copy; 2025 Medicine Store. All rights reserved.</p>
+    </div>
 
-      
-    </footer>
-  </body>
+  </footer>
+</body>
+
 </html>
