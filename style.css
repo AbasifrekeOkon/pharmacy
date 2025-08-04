@@ -76,9 +76,9 @@ body {
   font-family: monospace;
   font-size: 2rem;
 }
-.navbar i {
+#icon {
   font-size: 2.7rem;
-  color: red;
+  color: green;
   margin-right: 10px;
 }
 .navba{
@@ -112,7 +112,7 @@ ul li a::after {
   transform-origin: right;
 }
 ul li a:hover {
-  color: #0077ff;
+  color: green;
 }
 ul li a:hover::after {
   transform: scaleX(1.5);
@@ -176,7 +176,7 @@ ul li a:hover::after {
   color: #fff;
 }
 button {
-  color: transparent;
+  background-color: green;
   padding: 12px 24px;
   font-size: 1.2rem;
   border-radius: 6px;
@@ -185,25 +185,14 @@ button {
   position: relative;
   left: 33%;
   margin-top: 6rem;
-  animation: transfer;
-  animation-timing-function: ease-in-out;
-  animation-duration: 2s;
-  animation-name: but;
-  animation-iteration-count: infinite;
-  animation-delay: 0s;
+ 
+
 }
 
-/* @keyframes but {
-  from {
-    background-color: var(--header-color);
-   
-  }
-  to {
-    background-color: green;
-  }
-} */
+
 button a {
   text-decoration: none;
+  color: white;
 }
 button:hover {
   background-color: #005bb5;
@@ -840,22 +829,81 @@ p {
   font-size: 2rem;
 }
 
-.subsect1{
+
+#subsect22{
+  padding-top: 4%;
+  display: flex;
+  justify-content: space-evenly;
+   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
+  height: 60vh;
+}
+.subsect22 img{
+  height: 80%;
+  border-radius: 50%;
+  
+}
+
+.tex h1{
+  color: var(--text-color);
+}
+.tex p{
+  color: #000;
+  width: 80%;
+}
+
+
+#dee-bus{
+  padding-top: 4%;
+  display: flex;
+  justify-content: space-evenly;
+   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
+  height: 60vh;
+}
+.dee-bus img{
+  height: 70%;
+  border-radius: 50%;
+  
+}
+
+.bus-text h1{
+  color: var(--text-color);
+}
+.bus-text p{
+  color: #000;
+  width: 80%;
+}
+
+#screen{
   padding-top: 5%;
   display: flex;
-  justify-content: space-between;
-
+  justify-content: space-evenly;
+     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
+  height: 60vh;
 }
 
-.picture img{
-  border-radius: 20px 30px;
+.screen-text h1{
+color: var(--text-color);
 }
-.writing h1{
- color: green;
-}
-
-.writing p{
+.screen-text p{
   color: #000;
-  font-size: 1.3rem;
-  width: 70%;
+  width: 80%;
+}
+
+.screen img{
+  border-radius: 50%;
+}
+
+#testimonials{
+  text-align: center;
+  padding-top: 4%;
+  box-sizing: border-box;
+}
+
+#textimonial h1,p{
+  color: var(--text-color);
+}
+
+.review-img img{
+  width: 100%;
+  height: 30vh;
 }
