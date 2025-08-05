@@ -492,7 +492,7 @@ figcaption {
   padding: 10px 8px 6px 8px;
   border-radius: 8px;
   font-size: 1.1rem;
-  height: 100px;
+  height: 130px;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 }
 #can{
@@ -563,6 +563,10 @@ figcaption {
   color: #0077ff;
   margin-bottom: 12px;
 }
+.rating i{
+color: #000;
+}
+
 
 
 
@@ -706,16 +710,33 @@ p {
 
 
 #contact{
-  display: flex;
+  /* display: flex; */
   padding-top: 8%;
+
 }
-.contact {
+.contact{
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px 100px;
+}
+.contact-hat {
   max-width: 600px;
   margin: 40px auto;
   padding: 20px;
   background-color: #f9f9f9;
   border: 1px solid #ddd;
   border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.location {
+    max-width: 100%;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  height: 60vh;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
@@ -893,17 +914,89 @@ color: var(--text-color);
   border-radius: 50%;
 }
 
+
+/* testimonails  section */
 #testimonials{
   text-align: center;
   padding-top: 4%;
   box-sizing: border-box;
 }
 
-#textimonial h1,p{
+#textimonials h1{
   color: var(--text-color);
+  font-size: 2rem;
+}
+#dan{
+  color: var(--text-color);
+  font: 800;
+  font-size: 2rem;
 }
 
 .review-img img{
   width: 100%;
   height: 30vh;
+}
+.review-text h2{
+  color: var(--text-color);
+}
+.customer-reviews{
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.13);
+
+}
+#can1{
+  visibility: hidden;
+  opacity:0;
+  transition: opacity 0.5s;
+  color: #000;
+}
+.customer-reviews:hover #can1{
+visibility: visible;
+opacity: 1;
+}
+
+
+/* frequently asked question */
+
+#faq h3{
+color: var(--text-color);
+text-align: center;
+padding-top: 7%;
+font-size: 2rem;
+}
+
+.faq{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 10px 20px;
+  padding: 10px;
+}
+
+.question{
+  width: 100%;
+   box-shadow: 8px 4px 10px rgba(0, 0, 0, 0.1);
+  height: 25vh;
+  padding-top: 3%;
+}
+.faq-question{
+  height: 60px;
+  font-size: 25px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+
+}
+
+.question h1{
+  text-align: center;
+  font-size: 2rem;
+  color: var(--text-color);
+}
+.faq-answer{
+  display: none;
+}
+.icon{
+  float: right;
+  font-size: 18px;
+}
+.active .icon{
+  transform: rotate(45deg);
 }
