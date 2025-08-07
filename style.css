@@ -338,50 +338,6 @@ button:hover::after {
   font-size: 2rem;
   
 }
-/* #service {
-  padding: 50px;
-  text-align: center;
-}
-
-#service h1 {
-  font-size: 36px;
-  margin-bottom: 20px;
-}
-
-.service-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-.service-card {
-  width: calc(33.33% - 20px);
-  margin: 20px; */
-  /* border: 1px solid #ccc;
-  border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-}
-
-.service-card img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  border-top-left-radius: 10px;
-  border-top-right-radius: 10px;
-}
-
-.service-card .text {
-  padding: 20px;
-}
-.service-card h2 {
-  font-size: 24px;
-  margin-bottom: 10px;
-}
-
-.service-card p {
-  font-size: 18px;
-  color: #666;
-}  */
 
 
 /* section four */
@@ -421,7 +377,6 @@ button:hover::after {
 .products {
   display: flex;
   width: fit-content;
-  animation: translateX 60s linear infinite;
 }
 
 .product {
@@ -439,17 +394,7 @@ button:hover::after {
   object-fit: cover;
   border-radius: 10px;
 }
-@keyframes translateX {
-  0% {
-    transform: translateX(0);
-  }
-  50% {
-    transform: translateX(-50%);
-  }
-  100% {
-    transform: translateX(0);
-  }
-}
+
 figcaption {
   height: 80px;
 }
@@ -922,8 +867,8 @@ p{
 }
 
 .fae {
-  font-size: 18px;
-  color: #666;
+  font-size: 25px;
+  color: #000;
   margin-bottom: 40px;
 }
 
@@ -1226,7 +1171,7 @@ p{
 }
 
 .div1 {
-  width: calc(30% - 100px);
+  width: calc(50% - 200px);
   margin: 20px;
   padding: 20px;
   border: 1px solid #ccc;
@@ -1240,14 +1185,17 @@ p{
 }
 
 #Milestones {
-  padding: 50px;
+ padding-top: 7%;
 }
 
 #Milestones h1 {
   text-align: center;
   margin-bottom: 20px;
 }
-
+.milestones{
+  display: flex;
+  justify-content: space-around;
+}
 .sect2 ol {
   list-style: none;
   padding: 0;
@@ -1258,8 +1206,9 @@ p{
 }
 
 .sect2 li {
-  width: calc(33.33% - 20px);
+  width: calc(50% - 40px);
   margin: 20px;
+  font-size: 20px;
   padding: 20px;
   border: 1px solid #ccc;
   border-radius: 10px;
@@ -1269,8 +1218,10 @@ p{
 .statement {
   margin-top: 50px;
   padding: 50px;
+  width: 50%;
   background-color: #f7f7f7;
   text-align: center;
+  height: 35vh;
 }
 
 .statement h1 {
@@ -1278,7 +1229,7 @@ p{
 }
 
 .state p {
-  font-size: 18px;
+  font-size: 25px;
 }
 
 
@@ -1296,6 +1247,8 @@ p{
 .team {
   width: calc(25% - 20px);
   margin: 20px;
+  height: 50vh;
+  overflow-y: scroll;
   padding: 20px;
   border: 1px solid #ccc;
   border-radius: 10px;
@@ -1379,3 +1332,103 @@ footer {
   margin-right: 20px;
   font-size: 24px;
 }
+
+
+/* product secton for css */
+#sect1 {
+  padding: 50px;
+  text-align: center;
+}
+
+#sect1 .text {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.loader {
+  border: 8px solid #f3f3f3;
+  border-top: 8px solid #3498db;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 2s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+#sect2 {
+  padding: 50px;
+  padding-top: 10%;
+}
+
+#sect2 h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product {
+  width: calc(25% - 20px);
+  margin: 20px;
+  position: relative;
+}
+
+.product img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product .back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  color: #fff;
+  display: none;
+}
+
+.product:hover .back {
+  display: block;
+}
+
+.product .back h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.product .back p {
+  font-size: 25px;
+  color: #fff;
+}
+
+.product .back i {
+  color: #ffd700;
+  font-size: 18px;
+  margin-right: 5px;
+}
+
+
+
+
+
+  
