@@ -138,7 +138,7 @@ a:hover {
 
 .sect1 {
   position: relative;
-  left: 7%;
+  /* left: 7%; */
   font-size: 30px;
   color: rgb(2, 2, 110);
   top: 35%;
@@ -152,9 +152,9 @@ a:hover {
 #typingly{
   color: #fff;
   position: relative;
-  right :25%
+  right :15%
 }
-button {
+.fan {
   background-color: green;
   padding: 12px 24px;
   font-size: 1.2rem;
@@ -163,7 +163,7 @@ button {
   transition: background-color 0.3s ease;
   position: relative;
   left: -10%;
-  margin-top: 6rem;
+  bottom: 50%;
  
 
 }
@@ -362,6 +362,7 @@ button:hover::after {
 }
 #sect4 h1 {
   text-align: center;
+  color: #fff;
 }
 .sect4 {
   padding: 20px;
