@@ -38,7 +38,8 @@ header {
 
 #icon {
   margin-left: 10px;
-  font-size: 24px;
+  font-size: 40px;
+  color: green;
 }
 
 ul {
@@ -60,20 +61,24 @@ a {
 a:hover {
   color: #ccc;
 }
-
+.navba{
+  color: #fff;
+  font-size: 24px;
+}
 .dropdown {
   position: relative;
 }
 
 .dropdown-toggle {
   cursor: pointer;
+  color: #fff;
 }
 
 .dropdown-menu {
   position: absolute;
   top: 100%;
   right: 0;
-  background-color: #333;
+  background-color: #fff;
   padding: 10px;
   display: none;
 }
@@ -157,7 +162,7 @@ button {
   border: none;
   transition: background-color 0.3s ease;
   position: relative;
-  left: 33%;
+  left: -10%;
   margin-top: 6rem;
  
 
@@ -1426,6 +1431,300 @@ footer {
   font-size: 18px;
   margin-right: 5px;
 }
+
+
+@media screen and (max-width: 768px) {
+  /* Header Section */
+  header {
+    padding: 10px;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .navbar ul {
+    display: none;
+  }
+  
+  .navba {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 10px;
+  }
+  
+  .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #333;
+    padding: 10px;
+    display: none;
+  }
+  
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+  
+  /* Section 1 */
+ #sect1 .sect1 {
+    top: 20%;
+    left: 10%;
+    right: 10%;
+  }
+  
+  #sect1 .text {
+    font-size: 18px;
+  }
+  
+  #sect1 .subsect1 p {
+    font-size: 16px;
+  }
+  
+  #sect1 button {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+
+
+
+  
+  /* Section 2 */
+  .worker {
+    flex-direction: column;
+    padding-top: 10%;
+  }
+  
+  .sect2 {
+    width: 100%;
+    margin: 20px 0;
+  }
+  
+  /* Section 3 */
+  .service-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  
+  .service-card {
+    width: 100%;
+    margin: 20px 0;
+  }
+  
+  /* Section 4 */
+  #sect4 {
+    padding: 20px;
+  }
+  
+  .sect4 p {
+    font-size: 18px;
+  }
+  
+  /* Section 5 */
+  .products {
+    flex-direction: column;
+    margin: auto;
+  }
+  
+  .product {
+    width: 100%;
+    margin: 20px 0;
+  
+  }
+  
+  /* Section 7 */
+  .customer {
+    flex-direction: column;
+  }
+  
+  .customer-reviews {
+    width: 100%;
+    margin: 20px 0;
+  }
+  
+  /* Section 8 */
+  .sect8 {
+    flex-direction: column;
+  }
+  
+  .rating {
+    width: 100%;
+    margin: 20px 0;
+  }
+  
+  /* Footer */
+  footer {
+    padding: 20px;
+  }
+  
+  .first {
+    flex-direction: column;
+  }
+  
+  .footer-logo {
+    margin-bottom: 20px;
+  }
+  
+  .footer-contact {
+    margin-bottom: 20px;
+  }
+
+
+
+/* at media screen for contact page */
+
+
+  /* Contact Section */
+  #contact {
+    padding: 20px;
+    padding-top: 20%;
+  }
+  
+  .contact {
+    flex-direction: column;
+  }
+  
+  .contact-hat {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .location {
+    width: 100%;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+  }
+  
+  #button {
+    width: 70%;
+    padding: 10px;
+    left: 15%;
+  }
+  
+  /* Footer */
+  footer {
+    padding: 20px;
+  }
+  
+  .first {
+    flex-direction: column;
+  }
+  
+  .footer-logo {
+    margin-bottom: 20px;
+  }
+  
+  .footer-contact {
+    margin-bottom: 20px;
+  }
+  
+  .privacy {
+    padding-top: 20px;
+  }
+  
+  .footer-links {
+    margin-bottom: 20px;
+  }
+  
+  .social-media {
+    margin-bottom: 20px;
+  }
+
+
+  /* About Section */
+   /* Journey Section */
+  #journey {
+    padding: 20px;
+    padding-top: 20%;
+  }
+  
+  .journey {
+    flex-direction: column;
+  }
+  
+  .div1 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  /* Milestones Section */
+  #Milestones {
+    padding: 20px;
+  }
+  
+  .milestones {
+    flex-direction: column;
+  }
+  
+  .sect2 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .statement {
+    width: 100%;
+  }
+  
+  /* Team Section */
+  #team-photo {
+    padding: 20px;
+    margin:auto;
+  }
+  
+  .team-photo {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  
+  .team {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  /* Footer */
+  footer {
+    padding: 20px;
+  }
+  
+  .first {
+    flex-direction: column;
+  }
+  
+  .footer-logo {
+    margin-bottom: 20px;
+  }
+  
+  .footer-contact {
+    margin-bottom: 20px;
+  }
+  
+  .privacy {
+    padding-top: 20px;
+  }
+  
+  .footer-links {
+    margin-bottom: 20px;
+  }
+  
+  .social-media {
+    margin-bottom: 20px;
+  }
+}
+
+
+
+
+
+
 
 
 
