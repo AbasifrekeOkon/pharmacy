@@ -1474,6 +1474,7 @@ footer {
     top: 20%;
     left: 10%;
     right: 10%;
+   
   }
   
   #sect1 .text {
@@ -1496,9 +1497,11 @@ footer {
   /* Section 2 */
   .worker {
     flex-direction: column;
-    padding-top: 10%;
+    padding-top: 20%;
   }
-  
+  .sect2 img{
+    width: 100%;
+  }
   .sect2 {
     width: 100%;
     margin: 20px 0;
@@ -1510,8 +1513,9 @@ footer {
   }
   
   .service-card {
-    width: 100%;
+    width: 80%;
     margin: 20px 0;
+    margin: auto;
   }
   
   /* Section 4 */
@@ -1541,8 +1545,9 @@ footer {
   }
   
   .customer-reviews {
-    width: 100%;
+    width: 80%;
     margin: 20px 0;
+    margin: auto;
   }
   
   /* Section 8 */
@@ -1551,10 +1556,12 @@ footer {
   }
   
   .rating {
-    width: 100%;
+    width: 80%;
     margin: 20px 0;
+    margin: auto;
   }
-  
+ 
+
   /* Footer */
   footer {
     padding: 20px;
@@ -1673,6 +1680,16 @@ footer {
   
   .statement {
     width: 100%;
+    margin: 20px auto;
+    margin: auto;
+  }
+
+  .state p{
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 18px;
+  
   }
   
   /* Team Section */
@@ -1718,7 +1735,145 @@ footer {
   .social-media {
     margin-bottom: 20px;
   }
+/* at section for service page */
+ /* Section 1 */
+  .sectan1 {
+    padding: 20px;
+    padding-top: 20%;
+  }
+  
+  .sectan1 h1 {
+    font-size: 24px;
+  }
+  
+  /* Sub Section */
+  #subsect22 {
+    flex-direction: column;
+  }
+  
+  .subsect22 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .tex {
+    width: 100%;
+  }
+  
+  /* Dee Bus Section */
+  #dee-bus {
+    flex-direction: column;
+  }
+  
+  .dee-bus {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .bus-text {
+    width: 100%;
+  }
+  
+  /* Screen Section */
+  #screen {
+    flex-direction: column;
+  }
+  
+  .screen {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .screen-text {
+    width: 100%;
+  }
+  
+  /* Testimonials Section */
+  #testimonials {
+    padding: 20px;
+  }
+  
+  .customer {
+    flex-direction: column;
+  }
+  .review-img img {
+    width: 80%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .customer-reviews {
+    width: 100%;
+    margin: 20px auto;
+  }
+
+  .customer-reviews {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  /* FAQ Section */
+  #faq {
+    padding: 20px;
+  }
+  
+  .faq {
+    flex-direction: column;
+  }
+  
+  .question {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  /* Benefit Section */
+  #benefit {
+    padding: 20px;
+  }
+  
+  .benefit {
+    flex-direction: column;
+  }
+  
+  .div {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  /* Footer */
+  footer {
+    padding: 20px;
+  }
+  
+  .first {
+    flex-direction: column;
+  }
+  
+  .footer-logo {
+    margin-bottom: 20px;
+  }
+  
+  .footer-contact {
+    margin-bottom: 20px;
+  }
+  
+  .privacy {
+    padding-top: 20px;
+  }
+  
+  .footer-links {
+    margin-bottom: 20px;
+  }
+  
+  .social-media {
+    margin-bottom: 20px;
+  }
 }
+
+
+
+
+
 
 
 
